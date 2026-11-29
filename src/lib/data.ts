@@ -378,12 +378,12 @@ export const MOTION_NOTE =
 // content views: begin
 export const CONTENT_VIEWS = {
   kicker: 'Views, so far',
-  asOf: 'Numbers last updated Sun, Nov 22, 2026, 11:42 PM PT, from Instagram: @loomwest.design’s own numbers, and the public counts on client posts.',
+  asOf: 'Numbers last updated Sun, Nov 29, 2026, 8:59 AM PT, from Instagram: @loomwest.design’s own numbers, and the public counts on client posts.',
   cards: [
-    { value: 'About 78,400', label: 'Views on posts I made', caption: '99 posts and Reels for Loomwest and its clients: 18,658 counted exactly, plus about 59,700 from two counts Instagram rounds.' },
-    { value: '10,879', label: '@loomwest.design', caption: 'Views of the 94 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
-    { value: 'About 67,500', label: 'Client Reels', caption: 'Five Reels I made or edited for clients, four of them for Pastelaria Adega: 7,779 exact, plus about 59,700 rounded.' },
-    { value: '1,367', label: 'Best Loomwest Reel yet', caption: '“Could someone in San Jose see a sign in Gilroy?” The first Loomwest Reel past 1,000 views, within five hours of posting.', href: 'https://www.instagram.com/reel/DgEXQwQzMWj/' },
+    { value: 'About 86,100', label: 'Views on posts I made', caption: '108 posts and Reels for Loomwest and its clients: 25,177 counted exactly, plus about 60,900 from two counts Instagram rounds.' },
+    { value: '16,560', label: '@loomwest.design', caption: 'Views of the 103 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
+    { value: 'About 69,500', label: 'Client Reels', caption: 'Five Reels I made or edited for clients, four of them for Pastelaria Adega: 8,617 exact, plus about 60,900 rounded.' },
+    { value: '1,408', label: 'Best Loomwest Reel yet', caption: '“Could someone in San Jose see a sign in Gilroy?” The first Loomwest Reel past 1,000 views, since it posted on November 22, 2026.', href: 'https://www.instagram.com/reel/DgEXQwQzMWj/' },
   ],
 };
 // content views: end
