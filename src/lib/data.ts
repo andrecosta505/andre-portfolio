@@ -378,11 +378,11 @@ export const MOTION_NOTE =
 // content views: begin
 export const CONTENT_VIEWS = {
   kicker: 'Views, so far',
-  asOf: 'Numbers last updated Sun, Nov 29, 2026, 8:59 AM PT, from Instagram: @loomwest.design’s own numbers, and the public counts on client posts.',
+  asOf: 'Numbers last updated Mon, Nov 30, 2026, 10:25 AM PT (client counts as read Sun, Nov 29, 2026, 8:59 AM PT), from Instagram (@loomwest.design’s own numbers and the public counts on client posts) and TikTok (the public counts on my music history shorts).',
   cards: [
-    { value: 'About 86,100', label: 'Views on posts I made', caption: '108 posts and Reels for Loomwest and its clients: 25,177 counted exactly, plus about 60,900 from two counts Instagram rounds.' },
-    { value: '16,560', label: '@loomwest.design', caption: 'Views of the 103 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
-    { value: 'About 69,500', label: 'Client Reels', caption: 'Five Reels I made or edited for clients, four of them for Pastelaria Adega: 8,617 exact, plus about 60,900 rounded.' },
+    { value: 'About 143,500', label: 'Views on posts I made', caption: '115 posts, Reels and TikToks for Loomwest, its clients and my own channel: 39,177 counted exactly, plus about 104,300 from five counts the apps round, about 22,200 of them on two TikTok music history shorts.' },
+    { value: '18,170', label: '@loomwest.design', caption: 'Views of the 105 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
+    { value: 'About 103,100', label: 'Client Reels', caption: 'Eight Reels I made or edited for clients, seven of them for Pastelaria Adega: 21,007 exact, plus about 82,100 rounded.' },
     { value: '1,408', label: 'Best Loomwest Reel yet', caption: '“Could someone in San Jose see a sign in Gilroy?” The first Loomwest Reel past 1,000 views, since it posted on November 22, 2026.', href: 'https://www.instagram.com/reel/DgEXQwQzMWj/' },
   ],
 };
@@ -435,6 +435,14 @@ export const FILMS: Film[] = [
     id: 'just-launched-01-petiscos-v2', index: '08', title: 'Just Launched No. 1: Petiscos by Adega', length: '38 seconds', style: 'Phone screens',
     line: "Petiscos by Adega's new website: the old menu was a set of pictures, now every dish is real text you can search and translate, and a table or an order is one tap away.",
     ran: [{ label: 'Instagram Reel, @loomwest.design with @petiscosadega, Oct 9, 2026', href: 'https://www.instagram.com/reel/DeS2nrXCc5F/' }],
+  },
+  // Added 2026-11-30: Reel 03, posted Wed 11/25 8:27 AM (instagram.com/reel/DgK9S2izuiY, read on the account 11/30). Facts as
+  // in its caption (KIT, 2025, 197 volunteers, controlled test). Preview 360x640, silent, CRF 35 (under QA's 600 KB).
+  {
+    id: 'the-next-room-33s', index: '09', title: 'The Next Room', length: '33 seconds', style: 'Dark 3D scene',
+    line: 'In a controlled study, ordinary Wi-Fi recognized people by the way they walk, even from the next room; the film turns that into a question for local businesses and ends on the free Website Report Card’s hours check.',
+    note: 'The narrator is an AI voice; the listing on the phone is a made-up example.',
+    ran: [{ label: 'Instagram Reel, @loomwest.design, Nov 25, 2026', href: 'https://www.instagram.com/reel/DgK9S2izuiY/' }],
   },
 ];
 

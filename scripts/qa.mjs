@@ -20,7 +20,7 @@
 // the four numbers, "Visit loomwest.com" in a new tab); Experience as Loomwest's dated milestones (thirteen since 2026-10-28) ending on
 // "Next: your business?"; the web-only achievement numbers; the résumé PDF still 200. Round 5 addition (Andre, about
 // 9:35 PM): four skill families (Web, Ads & marketing, Motion & video, Platforms; 17 elements) and the third Work tab,
-// "Motion & Reels": nothing from /motion/ in the first load, eight film cards, each a silent looping preview that loads
+// "Motion & Reels": nothing from /motion/ in the first load, nine film cards, each a silent looping preview that loads
 // and plays only in view (muted, looped, its poster), a pause / play button, "Watch with sound" links to loomwest.com's
 // Content Studio & Ads page and the posted Report Card Reel; with reduced motion nothing plays until the button is pressed.
 // Round 6 (2026-10-08): the case study's desktop and phone frames show loomwest.com's hero moving: nothing from the
@@ -518,9 +518,9 @@ async function open(browser, opts = {}) {
     };
   });
   const f1 = await film();
-  check('Motion & Reels holds the seven films and the Petiscos Reel; the first plays its silent preview in view (muted, looping, with its poster, no controls)', f1.n === 8 && f1.titles.join('|') === 'Website Report Card|One Tap|On the Map|Five Checks|Before and After|Blueprint|Detailers|Just Launched No. 1: Petiscos by Adega' && f1.first && f1.first.src === '/motion/report-card-20s-v3.mp4' && /report-card-20s-v3-poster\.webp$/.test(f1.first.poster) && !f1.first.paused && f1.first.muted && f1.first.loop && !f1.first.controls && f1.btn[0] === 'true', JSON.stringify({ ...f1, links: undefined }));
-  const linkOk = f1.links.slice(0, 7).every((l) => l[0] && /^https:\/\/loomwest\.com\/content\.html#film-/.test(l[0][0]) && l[0][1] === '_blank') && f1.links[0][1]?.[0] === 'https://www.instagram.com/reel/DeLIQncghQH/' && f1.links.slice(1).every((l) => l.length === 1) && f1.links[7][0]?.[0] === 'https://www.instagram.com/reel/DeS2nrXCc5F/' && f1.links[7][0]?.[1] === '_blank';
-  check('each film links "Watch with sound" to its place on loomwest.com in a new tab; the Report Card also to its posted Reel; the Petiscos Reel to Instagram', linkOk, JSON.stringify(f1.links.map((l) => l.map((x) => x[0].replace('https://', '')))));
+  check('Motion & Reels holds the seven films, the Petiscos Reel and The Next Room (Reel 03, posted 11/25); the first plays its silent preview in view (muted, looping, with its poster, no controls)', f1.n === 9 && f1.titles.join('|') === 'Website Report Card|One Tap|On the Map|Five Checks|Before and After|Blueprint|Detailers|Just Launched No. 1: Petiscos by Adega|The Next Room' && f1.first && f1.first.src === '/motion/report-card-20s-v3.mp4' && /report-card-20s-v3-poster\.webp$/.test(f1.first.poster) && !f1.first.paused && f1.first.muted && f1.first.loop && !f1.first.controls && f1.btn[0] === 'true', JSON.stringify({ ...f1, links: undefined }));
+  const linkOk = f1.links.slice(0, 7).every((l) => l[0] && /^https:\/\/loomwest\.com\/content\.html#film-/.test(l[0][0]) && l[0][1] === '_blank') && f1.links[0][1]?.[0] === 'https://www.instagram.com/reel/DeLIQncghQH/' && f1.links.slice(1).every((l) => l.length === 1) && f1.links[7][0]?.[0] === 'https://www.instagram.com/reel/DeS2nrXCc5F/' && f1.links[7][0]?.[1] === '_blank' && f1.links[8][0]?.[0] === 'https://www.instagram.com/reel/DgK9S2izuiY/' && f1.links[8][0]?.[1] === '_blank';
+  check('each film links "Watch with sound" to its place on loomwest.com in a new tab; the Report Card also to its posted Reel; the Petiscos Reel and The Next Room to Instagram', linkOk, JSON.stringify(f1.links.map((l) => l.map((x) => x[0].replace('https://', '')))));
   const media = await page.evaluate(async () => {
     const ids = [...document.querySelectorAll('#wk-tabpanel-motion .mo-card')].map((c) => c.dataset.film);
     const out = [];
@@ -533,7 +533,7 @@ async function open(browser, opts = {}) {
     }
     return out;
   });
-  check('all eight previews (video/mp4, under 600 KB each) and posters (image/webp) answer 200', media.length === 16 && media.every((m) => m[1] === 200 && m[2]) && media.filter((m) => m[0].endsWith('.mp4')).every((m) => m[3] < 600000), media.map((m) => `${m[0].split('/').pop()} ${m[1]} ${Math.round(m[3] / 1024)}KB`).join(', '));
+  check('all nine previews (video/mp4, under 600 KB each) and posters (image/webp) answer 200', media.length === 18 && media.every((m) => m[1] === 200 && m[2]) && media.filter((m) => m[0].endsWith('.mp4')).every((m) => m[3] < 600000), media.map((m) => `${m[0].split('/').pop()} ${m[1]} ${Math.round(m[3] / 1024)}KB`).join(', '));
   await page.click('#wk-tabpanel-motion .mo-card >> nth=0 >> .mo-toggle');
   await sleep(500);
   const f2 = await film();
