@@ -378,12 +378,12 @@ export const MOTION_NOTE =
 // content views: begin
 export const CONTENT_VIEWS = {
   kicker: 'Views, so far',
-  asOf: 'Numbers last updated Mon, Nov 30, 2026, 10:25 AM PT (client counts as read Sun, Nov 29, 2026, 8:59 AM PT), from Instagram (@loomwest.design’s own numbers and the public counts on client posts) and TikTok (the public counts on my music history shorts).',
+  asOf: 'Numbers last updated Tue, Dec 15, 2026, 12:32 AM PT, from Instagram (@loomwest.design’s own numbers and the public counts on client posts) and TikTok (the public counts on my music history shorts).',
   cards: [
-    { value: 'About 143,500', label: 'Views on posts I made', caption: '115 posts, Reels and TikToks for Loomwest, its clients and my own channel: 39,177 counted exactly, plus about 104,300 from five counts the apps round, about 22,200 of them on two TikTok music history shorts.' },
-    { value: '18,170', label: '@loomwest.design', caption: 'Views of the 105 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
-    { value: 'About 103,100', label: 'Client Reels', caption: 'Eight Reels I made or edited for clients, seven of them for Pastelaria Adega: 21,007 exact, plus about 82,100 rounded.' },
-    { value: '1,408', label: 'Best Loomwest Reel yet', caption: '“Could someone in San Jose see a sign in Gilroy?” The first Loomwest Reel past 1,000 views, since it posted on November 22, 2026.', href: 'https://www.instagram.com/reel/DgEXQwQzMWj/' },
+    { value: 'About 151,900', label: 'Views on posts I made', caption: '127 posts, Reels and TikToks for Loomwest, its clients and my own channel: 44,053 counted exactly, plus about 107,800 from five counts the apps round, about 22,500 of them on two TikTok music history shorts.' },
+    { value: '21,902', label: '@loomwest.design', caption: 'Views of the 117 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
+    { value: 'About 107,500', label: 'Client Reels', caption: 'Eight Reels I made or edited for clients, seven of them for Pastelaria Adega: 22,151 exact, plus about 85,300 rounded.' },
+    { value: '1,459', label: 'Best Loomwest Reel yet', caption: '“How an orb weaver spider builds its web, drawn in code.” 1,459 views, since it posted on December 5, 2026.', href: 'https://www.instagram.com/reel/Dgluytov6TJ/' },
   ],
 };
 // content views: end
