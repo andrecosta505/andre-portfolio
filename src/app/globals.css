@@ -35,6 +35,7 @@
 
 @layer base {
   html {
+    scroll-padding-top: 82px; /* WCAG 2.2 2.4.11: the fixed nav is 66px (58 on phones) */
     background: var(--paper);
     color: var(--ink);
     -webkit-text-size-adjust: 100%;
