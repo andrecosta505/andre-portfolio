@@ -378,11 +378,11 @@ export const MOTION_NOTE =
 // content views: begin
 export const CONTENT_VIEWS = {
   kicker: 'Views, so far',
-  asOf: 'Numbers last updated Sun, Dec 20, 2026, 10:57 PM PT, from Instagram (@loomwest.design’s own numbers and the public counts on client posts) and TikTok (the public counts on my music history shorts).',
+  asOf: 'Numbers last updated Sun, Dec 27, 2026, 8:51 AM PT, from Instagram (@loomwest.design’s own numbers and the public counts on client posts) and TikTok (the public counts on my music history shorts).',
   cards: [
-    { value: 'About 209,600', label: 'Views on posts I made', caption: '132 posts, Reels and TikToks for Loomwest, its clients and my own channel: 44,613 counted exactly, plus about 165,000 from seven counts the apps round, about 79,600 of them on four TikTok music history shorts.' },
-    { value: '22,388', label: '@loomwest.design', caption: 'Views of the 120 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
-    { value: 'About 107,600', label: 'Client Reels', caption: 'Eight Reels I made or edited for clients, seven of them for Pastelaria Adega: 22,225 exact, plus about 85,400 rounded.' },
+    { value: 'About 211,400', label: 'Views on posts I made', caption: '142 posts, Reels and TikToks for Loomwest, its clients and my own channel: 36,303 counted exactly, plus about 175,100 from eight counts the apps round, about 79,600 of them on four TikTok music history shorts.' },
+    { value: '23,980', label: '@loomwest.design', caption: 'Views of the 130 posts and Reels on Loomwest’s own account, counted exactly by Instagram.' },
+    { value: 'About 107,800', label: 'Client Reels', caption: 'Eight Reels I made or edited for clients, seven of them for Pastelaria Adega: 12,323 exact, plus about 95,500 rounded.' },
     { value: '1,460', label: 'Best Loomwest Reel yet', caption: '“How an orb weaver spider builds its web, drawn in code.” 1,460 views, since it posted on December 5, 2026.', href: 'https://www.instagram.com/reel/Dgluytov6TJ/' },
   ],
 };
